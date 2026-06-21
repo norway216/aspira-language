@@ -7,7 +7,7 @@ A comprehensive guide to learning languages, from foundational basics to advance
 | Language | Directory | Status |
 |----------|-----------|--------|
 | **English** | [english/](english/) | Complete (48 files, 12 sections) |
-| **Japanese** | [japanese/](japanese/) | In progress |
+| **Japanese** | [japanese/](japanese/) | Complete (13 files, 13 sections) |
 
 ---
 
@@ -91,28 +91,94 @@ A complete guide expanding on each section of the English Learning Roadmap with 
 
 ---
 
+## Japanese Learning Roadmap
+
+A complete guide to learning Japanese, from writing systems to JLPT N1 proficiency. Each section is expanded with detailed explanations, Japanese examples with translations, and actionable practice routines.
+
+### Table of Contents
+
+### 1. [Foundations — Writing Systems](japanese/foundations/)
+- [Hiragana, Katakana & Kanji](japanese/foundations/writing-systems.md) — Master the three Japanese scripts with complete kana charts, stroke order rules, and a 7-day learning plan.
+
+### 2. [Basic Pronunciation](japanese/basic-pronunciation/)
+- [Pronunciation Basics](japanese/basic-pronunciation/pronunciation-basics.md) — The five pure vowels, tricky consonants (ら-row, ふ, つ, ん), mora timing, and pitch accent awareness.
+
+### 3. [Essential Grammar](japanese/essential-grammar/)
+- [Sentence Structure & Particles](japanese/essential-grammar/sentence-structure-and-particles.md) — SOV word order, the complete particle system (は、が、を、に、で、へ、の、と、も), verb groups (う/る/irregular), and essential sentence patterns with examples.
+
+### 4. [Vocabulary Building](japanese/vocabulary-building/)
+- [Daily Life Vocabulary](japanese/vocabulary-building/daily-life-vocabulary.md) — Survival expressions, numbers and counters, time/dates, food, places, people, adjectives (い/な), and effective vocabulary learning strategies.
+
+### 5. [Listening Skills](japanese/listening-skills/)
+- [Listening Practice](japanese/listening-skills/listening-practice.md) — From learner materials (JapanesePod101, NHK Easy News) to native content (anime, YouTube, news), with a 3-stage progression path and active/passive listening plan.
+
+### 6. [Speaking Practice](japanese/speaking-practice/)
+- [Speaking Practice](japanese/speaking-practice/speaking-practice.md) — The self-introduction (自己紹介), role-playing scenarios (konbini, restaurant, directions), shadowing method for Japanese, and AI conversation prompts.
+
+### 7. [Reading Skills](japanese/reading-skills/)
+- [Reading Practice](japanese/reading-skills/reading-practice.md) — Kana fluency benchmarks, graded readers (Tadoku), NHK Easy News step-by-step, manga recommendations by level, and realistic reading milestones.
+
+### 8. [Writing Practice](japanese/writing-practice/)
+- [Writing Practice](japanese/writing-practice/writing-practice.md) — Kana handwriting with stroke order rules, daily journal templates, Japanese typing setup (IME), self-correction checklist, and weekly writing plans.
+
+### 9. [Kanji Learning System](japanese/kanji-learning-system/)
+- [Kanji System](japanese/kanji-learning-system/kanji-system.md) — The top 30 radicals, mnemonic story creation, JLPT N5 kanji organized by category, and a 20-minute daily kanji routine targeting 5–10 new characters per day.
+
+### 10. [JLPT Roadmap](japanese/jlpt-roadmap/)
+- [JLPT Levels N5–N1](japanese/jlpt-roadmap/jlpt-levels.md) — What each level tests, example reading passages, real-world ability assessments, study plans per level, and a realistic 3–5 year timeline from zero to N1.
+
+### 11. [Daily Study Plan](japanese/daily-study-plan/)
+- [Daily Study Routine](japanese/daily-study-plan/daily-study-routine.md) — A 2-hour daily schedule with vocabulary/kanji, grammar, listening, and reading/speaking blocks, plus the 30-minute minimum for busy days.
+
+### 12. [Tools & Resources](japanese/tools-and-resources/)
+- [Japanese Learning Tools](japanese/tools-and-resources/japanese-tools.md) — The essential toolkit: Anki decks, WaniKani, dictionaries, podcasts, YouTube channels, graded readers, manga recommendations, and the Minimalist Japanese Toolkit.
+
+### 13. [Learning Philosophy](japanese/learning-philosophy/)
+- [Japanese Learning Principles](japanese/learning-philosophy/japanese-learning-principles.md) — The 7 principles specific to Japanese: the marathon mindset, input first, context-based learning, kanji as a tool, consistency over intensity, environment design, and progress over perfection.
+
+---
+
 ## How to Use This Guide
 
-### If You're a Complete Beginner (A0–A1)
-Start with:
+### English Learners
+
+**If You're a Complete Beginner (A0–A1):**
 1. [Foundations](english/foundations/) — All 4 files to build your base
 2. [Listening Skills](english/listening-skills/) — Beginner slow audio
 3. [Learning Schedule](english/learning-schedule/) — The 1-hour daily plan
 4. [Learning Philosophy](english/learning-philosophy/) — To build the right mindset
 
-### If You're at Intermediate Level (A2–B1)
-Start with:
+**If You're at Intermediate Level (A2–B1):**
 1. [Listening Skills](english/listening-skills/) — Intermediate native content, shadowing
 2. [Speaking Skills](english/speaking-skills/) — Self-talk, role-playing, conversation practice
 3. [Vocabulary Expansion](english/vocabulary-expansion-system/) — Start Anki if you haven't
 4. [Grammar System](english/grammar-system/) — Perfect aspects, conditionals
 
-### If You're at Upper-Intermediate/Advanced Level (B2–C1)
-Start with:
+**If You're at Upper-Intermediate/Advanced Level (B2–C1):**
 1. [Grammar System](english/grammar-system/) — Advanced structures, inversion, cleft sentences
 2. [Pronunciation System](english/pronunciation-system/) — Connected speech, accent training
 3. [Writing Skills](english/writing-skills/) — Formal vs informal, email writing
 4. [Reading Skills](english/reading-skills/) — Technical reading, speed reading
+
+### Japanese Learners
+
+**If You're a Complete Beginner (Zero Japanese):**
+1. [Foundations — Writing Systems](japanese/foundations/) — Learn hiragana first (Week 1), then katakana (Week 2)
+2. [Basic Pronunciation](japanese/basic-pronunciation/) — Master the five pure vowels and mora timing from Day 1
+3. [Daily Study Plan](japanese/daily-study-plan/) — The 2-hour daily routine
+4. [Learning Philosophy](japanese/learning-philosophy/) — Understand why Japanese takes 3–4× longer than European languages
+
+**If You're at N5–N4 Level (Beginner to Elementary):**
+1. [Essential Grammar](japanese/essential-grammar/) — Master particles and verb conjugation
+2. [Vocabulary Building](japanese/vocabulary-building/) — Build your core vocabulary systematically
+3. [Kanji Learning System](japanese/kanji-learning-system/) — Start radicals and N5 kanji
+4. [Reading Skills](japanese/reading-skills/) — Begin graded readers (Level 0–2)
+
+**If You're at N3 Level and Above (Intermediate to Advanced):**
+1. [JLPT Roadmap](japanese/jlpt-roadmap/) — Set your target level and plan backward
+2. [Listening Skills](japanese/listening-skills/) — Transition to native content (anime, Japanese YouTube, news)
+3. [Speaking Practice](japanese/speaking-practice/) — Role-play, shadowing, conversation practice
+4. [Writing Practice](japanese/writing-practice/) — Daily journaling with self-correction and AI feedback
 
 ---
 
@@ -123,11 +189,11 @@ This entire guide is built on a few core beliefs about language learning:
 1. **Consistency over intensity** — 30 minutes every day beats 3 hours once a week.
 2. **Input + output balance** — You need both. Listening/reading feeds your brain; speaking/writing builds the skill.
 3. **Learn by context, not isolation** — Words and grammar rules only make sense in real situations.
-4. **Make English a daily habit** — Attach it to existing routines. Change your environment to make English the default.
+4. **Make your target language a daily habit** — Attach it to existing routines. Change your environment to make the language the default.
 5. **Embrace discomfort** — If it feels easy, you're not learning. The learning zone is where you're slightly uncomfortable.
 6. **Trust the process** — Progress is not linear. Plateaus are normal. Keep showing up.
 7. **Perfection is the enemy of progress** — Speak with mistakes. Write with errors. Correct them later. Communication now.
 
 ---
 
-> **Start where you are. Use what you have. Do what you can.** The best English learning plan is the one you actually follow. Pick one file from this guide, read it today, and do the practice it recommends tomorrow. Then repeat.
+> **Start where you are. Use what you have. Do what you can.** The best language learning plan is the one you actually follow. Pick one file from this guide, read it today, and do the practice it recommends tomorrow. Then repeat.
